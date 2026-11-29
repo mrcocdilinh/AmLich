@@ -1,4 +1,9 @@
 /* Final mobile refinements. Solar dates lead; lunar dates support quietly. */
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; overscroll-behavior-x: none; }
+body { touch-action: pan-y; }
+.app-shell, main, .dynamic-page, .modal, .page-head, .event-list, .moon-reminder, .setting-row, .lookup-result { max-width: 100%; min-width: 0; }
+.modal-backdrop { overflow-x: hidden; }
+input, select, textarea, button { max-width: 100%; }
 .day-cell { min-height: 55px; flex-direction: column; border: 0; background: transparent; color: var(--ink); }
 .day-cell b { font-size: 13px; line-height: 1.1; }
 .day-cell small { display: block; margin-top: 3px; font-size: 9px; line-height: 1; color: var(--muted); font-weight: 500; }

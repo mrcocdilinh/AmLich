@@ -1,0 +1,31 @@
+/* Final mobile refinements. Solar dates lead; lunar dates support quietly. */
+.day-cell { min-height: 55px; flex-direction: column; border: 0; background: transparent; color: var(--ink); }
+.day-cell b { font-size: 13px; line-height: 1.1; }
+.day-cell small { display: block; margin-top: 3px; font-size: 9px; line-height: 1; color: var(--muted); font-weight: 500; }
+.day-cell.muted { opacity: .42; }
+.day-cell.selected small { color: #d4d8df; }
+.day-cell.holiday { color: #bd5c4e; background: var(--coral-soft); }
+.day-cell.holiday small { color: #bd5c4e; }
+.day-cell.holiday i { font-style: normal; font-size: 7px; position: absolute; bottom: 3px; color: var(--coral); }
+.modal-close { background: var(--bg); }
+.lunar-detail { background: var(--bg); border-radius: 13px; padding: 13px; margin: -9px 0 14px; }
+.lunar-detail span, .lookup-result span { font-size: 9px; color: var(--muted); letter-spacing: 1px; display: block; }
+.lunar-detail strong { font: 700 18px Fraunces, serif; display: block; margin: 4px 0; }
+.lunar-detail small { color: var(--muted); font-size: 11px; }
+.holiday-detail { background: var(--coral-soft); color: #b95e4f; border-radius: 10px; padding: 10px; font-size: 12px; font-weight: 700; margin-bottom: 14px; }
+.detail-events strong { font-size: 12px; } .detail-events p { font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 9px; }
+.dynamic-page { padding-bottom: 95px; } .page-head { padding: 25px 22px; }
+.page-head h1 { font: 700 32px Fraunces, serif; margin: 0 0 9px; }.page-head > p:not(.eyebrow) { color: var(--muted); font-size: 12px; line-height: 1.6; }
+.page-head label { font-size: 11px; color: var(--muted); font-weight: 600; display: block; margin-top: 20px; }.page-head input { font: 500 13px 'DM Sans'; color: var(--ink); width: 100%; border: 1px solid var(--line); background: var(--surface); border-radius: 11px; padding: 13px; margin-top: 7px; }
+.event-list.full { margin: 0 22px; }.page-add { width: calc(100% - 44px); margin: 20px 22px; }.lookup-result { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin-top: 18px; display: grid; gap: 5px; }.lookup-result strong { font: 700 18px Fraunces, serif; margin-bottom: 10px; }.lookup-result em { font-style: normal; background: var(--coral-soft); color: #b95e4f; padding: 8px; border-radius: 8px; font-size: 11px; font-weight: 700; }
+.setting-row { display: flex; justify-content: space-between; align-items: center; background: var(--surface); border: 1px solid var(--line); padding: 14px; border-radius: 13px; margin-top: 10px; }.setting-row strong, .setting-row small { display: block; }.setting-row strong { font-size: 13px; }.setting-row small, .setting-note { font-size: 11px; color: var(--muted); margin-top: 4px; line-height: 1.5; }.setting-note { padding: 3px; }
+body.dark { --bg: #11141b; --surface: #1c222d; --ink: #eef1f5; --muted: #aab2c0; --line: #303846; --coral: #ee8a78; --coral-soft: #38282b; }
+body.dark .tabbar { background: rgba(28,34,45,.96); }
+body.dark .calendar-grid:not(.calendar-week) .day-cell { background: #202631; color: #edf1f7; border: 1px solid #36404f; box-shadow: none; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell b { color: #f4f6fa; font-size: 14px; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell small { color: #8f9aac; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell.muted { background: #181d26; border-color: #292f3b; opacity: 1; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell.muted b { color: #637084; } body.dark .calendar-grid:not(.calendar-week) .day-cell.muted small { color: #4c5666; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell.holiday { background: #3a292d; border-color: #704650; } body.dark .calendar-grid:not(.calendar-week) .day-cell.holiday b, body.dark .calendar-grid:not(.calendar-week) .day-cell.holiday small { color: #ffc1b4; }
+body.dark .calendar-grid:not(.calendar-week) .day-cell.selected { background: #ed846f; border-color: #ed846f; } body.dark .calendar-grid:not(.calendar-week) .day-cell.selected b, body.dark .calendar-grid:not(.calendar-week) .day-cell.selected small { color: white; }
+body.dark .date-card { background: #252d3c; } body.dark .tip-banner { background: #332b24; } body.dark .event-tag { background: #293a31; color: #a8cbb0; }

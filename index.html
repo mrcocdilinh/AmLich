@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>An Lịch · Lịch âm dương</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">☼</span><span>An Lịch</span></div>
+        <div class="top-actions">
+          <button class="icon-button" id="themeToggle" aria-label="Đổi giao diện" title="Đổi giao diện">◐</button>
+          <button class="avatar" id="loginButton" aria-label="Đăng nhập">AN</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="welcome-row">
+          <div>
+            <p class="eyebrow">THỨ BẢY, 29 THÁNG 11, 2026</p>
+            <h1>Ngày của bạn</h1>
+          </div>
+          <button class="month-picker" id="monthPicker">Tháng 11 <span>⌄</span></button>
+        </section>
+
+        <section class="date-card">
+          <div class="date-orbit"><span class="orbit-dot"></span><span>HÔM NAY</span></div>
+          <div class="date-main"><span class="day-number">29</span><span class="date-copy"><strong>Thứ Bảy</strong><small>09 tháng 10 • Bính Ngọ</small></span></div>
+          <div class="date-meta"><span>☀ 06:08</span><span>☾ 17:34</span><span class="lucky">Ngày tốt</span></div>
+        </section>
+
+        <section class="calendar-section">
+          <div class="section-head"><h2>Lịch tháng</h2><div class="calendar-nav"><button id="prevMonth">‹</button><span id="calendarLabel">Tháng 11 2026</span><button id="nextMonth">›</button></div></div>
+          <div class="calendar-grid calendar-week"><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span></div>
+          <div class="calendar-grid" id="calendarGrid"></div>
+          <div class="calendar-legend"><span><i class="dot coral"></i>Sự kiện</span><span><i class="dot sage"></i>Ngày âm</span><span><i class="dot violet"></i>Nhắc nhở</span></div>
+        </section>
+
+        <section class="upcoming-section">
+          <div class="section-head"><h2>Sắp tới</h2><button class="text-button" id="showAll">Xem tất cả <span>→</span></button></div>
+          <div class="event-list" id="eventList"></div>
+        </section>
+
+        <section class="tip-banner"><div class="tip-icon">✦</div><div><strong>Chuẩn bị ngày rằm</strong><p>Rằm tháng 10 còn 6 ngày nữa</p></div><button class="small-arrow" aria-label="Mở nhắc nhở">→</button></section>
+      </main>
+
+      <button class="fab" id="addEvent" aria-label="Thêm sự kiện">＋</button>
+      <nav class="tabbar"><button class="active"><span>▦</span><small>Lịch</small></button><button><span>✦</span><small>Nhắc nhở</small></button><button><span>⌕</span><small>Tra cứu</small></button><button><span>⚙</span><small>Cài đặt</small></button></nav>
+    </div>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose">×</button><p class="eyebrow">GHI CHÚ MỚI</p><h2 id="modalTitle">Thêm vào lịch</h2><form id="eventForm"><label>Tên sự kiện<input name="title" required placeholder="Ví dụ: Giỗ ông nội" /></label><div class="form-row"><label>Ngày dương<input name="date" type="date" value="2026-12-05" required /></label><label>Nhắc trước<select name="reminder"><option value="0">Đúng ngày</option><option value="1">1 ngày</option><option value="3" selected>3 ngày</option><option value="7">7 ngày</option></select></label></div><label>Ghi chú thêm<textarea name="notes" rows="3" placeholder="Thời gian, địa điểm hoặc điều cần chuẩn bị…"></textarea></label><label class="toggle-line"><input name="lunar" type="checkbox" checked /><span class="switch"></span><span>Lặp lại theo lịch âm hằng năm</span></label><button class="primary-button" type="submit">Lưu sự kiện <span>→</span></button></form></div></div>
+    <div class="modal-backdrop hidden" id="loginBackdrop"><div class="modal login-modal"><button class="modal-close" id="loginClose">×</button><div class="login-mark">☼</div><h2>Đồng bộ An Lịch</h2><p>Đăng nhập để giữ lại lịch và lời nhắc trên mọi thiết bị.</p><button class="oauth google" id="googleLogin"><b>G</b> Tiếp tục với Google</button><button class="oauth apple" id="appleLogin"><b>●</b> Tiếp tục với Apple</button><small class="login-note">Bản demo · Kết nối OAuth sẽ được thêm sau</small></div></div>
+    <script src="app.js"></script>
+  </body>
+</html>

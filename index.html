@@ -51,7 +51,7 @@
           <div class="event-list" id="eventList"></div>
         </section>
 
-        <section class="tip-banner"><div class="tip-icon">✦</div><div><strong>Chuẩn bị ngày rằm</strong><p>Rằm tháng 10 còn 6 ngày nữa</p></div><button class="small-arrow" aria-label="Mở nhắc nhở">→</button></section>
+        <section class="tip-banner"><div class="tip-icon">✦</div><div><strong id="tipTitle">Chuẩn bị ngày âm</strong><p id="tipCopy">Đang cập nhật ngày gần nhất</p></div><button class="small-arrow" aria-label="Mở nhắc nhở">→</button></section>
       </main>
 
       <button class="fab" id="addEvent" aria-label="Thêm sự kiện">＋</button>
@@ -62,6 +62,6 @@
     <div class="modal-backdrop hidden" id="dateBackdrop"><div class="modal date-modal"><button class="modal-close" id="dateClose">×</button><p class="eyebrow" id="detailWeekday">THỨ BẢY</p><h2 id="detailSolar">29 tháng 11</h2><div class="lunar-detail"><span>ÂM LỊCH</span><strong id="detailLunar">09 tháng 10</strong><small id="detailCanChi">Năm Bính Ngọ</small></div><div id="detailHoliday" class="holiday-detail hidden"></div><div class="detail-events"><strong>Ghi chú trong ngày</strong><div id="detailEvents"></div></div><button class="primary-button" id="detailAdd" type="button">Thêm ghi chú ngày này <span>＋</span></button></div></div>
     <div class="modal-backdrop hidden" id="pickerBackdrop"><div class="modal picker-modal"><button class="modal-close" id="pickerClose">×</button><p class="eyebrow">CHỌN THỜI GIAN</p><h2>Đến tháng bất kỳ</h2><div class="form-row"><label>Tháng<select id="pickerMonth"></select></label><label>Năm<select id="pickerYear"></select></label></div><button class="primary-button" id="pickerGo">Xem lịch <span>→</span></button></div></div>
     <div class="modal-backdrop hidden" id="loginBackdrop"><div class="modal login-modal"><button class="modal-close" id="loginClose">×</button><div class="login-mark">☼</div><h2>Đồng bộ An Lịch</h2><p>Đăng nhập để giữ lại lịch và lời nhắc trên mọi thiết bị.</p><button class="oauth google" id="googleLogin"><b>G</b> Tiếp tục với Google</button><button class="oauth apple" id="appleLogin"><b>●</b> Tiếp tục với Apple</button><small class="login-note">Bản demo · Kết nối OAuth sẽ được thêm sau</small></div></div>
-    <script src="app.js?v=6"></script>
+    <script src="app.js?v=8"></script>
   </body>
 </html>
